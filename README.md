@@ -6,10 +6,11 @@ Homebrew formulae for Maidware Project tools.
 
 ```sh
 brew tap Maidware-Project/tap
+brew trust Maidware-Project/tap   # Homebrew 7+ requires trust for third-party taps
 brew install maid-runner
 ```
 
-Or in one step:
+Or in one step (Homebrew asks to trust the formula interactively on 7+):
 
 ```sh
 brew install Maidware-Project/tap/maid-runner
